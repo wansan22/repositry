@@ -1,0 +1,14 @@
+Имя : Кирилл
+Группа : 9.24.3
+Адрес : http://localhost:8090/?p=5
+Команды 
+docker compose stop db
+docker compose ps -a
+docker compose start db
+docker compose ps 
+Старые и новые айди контейнеров
+1afa4c16dde046b1ee25519646789a15225671425cf98de828f55892c111d9dc
+18cfef362db0b50c29b1d0efed3ce7af381e897e485e92daeb5fced1c0ac5401
+
+a861bb28d226ea1c741cf9df75046fd6eb18b8c86dc8997e85844587c318e2bc
+a83192b383bd5a9a7ea42077f3256a71e7aeb56f1294c045b752a969e6b51748
