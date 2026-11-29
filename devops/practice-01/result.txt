@@ -1,0 +1,8 @@
+Имя: Кирилл Фомин
+Группа: 9.24.3 ИТ
+
+Команды из задания 7 (запуск my-copy, остановка и повторный запуск my-site):
+docker run -d --name my-copy -p 127.0.0.1:8082:80 student-site:v2
+docker stop my-site
+docker rm my-site
+docker run -d --name my-site -p 127.0.0.1:8081:80 student-site:v2
